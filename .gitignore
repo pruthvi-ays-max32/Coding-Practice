@@ -1,0 +1,11 @@
+# Ignore compiled Java files
+*.class
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore build output
+target/
+bin/
+out/
